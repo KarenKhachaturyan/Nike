@@ -1,0 +1,3 @@
+git init -> initialize git in folder
+git add . -> track all files
+git commit -m "added txt file" -> save to gi
